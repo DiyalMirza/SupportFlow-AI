@@ -211,14 +211,13 @@ The following screenshots demonstrate the application's interface, automation wo
 
 The React-based customer interface used by customers to communicate with the AI support agent.
 
-<p align="center">
-  <img src="docs/screenshots/UI%201.png" alt="SupportFlow AI customer chat interface – screenshot 1" width="48%">
-  <img src="docs/screenshots/UI%202.png" alt="SupportFlow AI customer chat interface – screenshot 2" width="48%">
-</p>
-<p align="center">
-  <img src="docs/screenshots/UI%203.png" alt="SupportFlow AI customer chat interface – screenshot 3" width="48%">
-  <img src="docs/screenshots/UI%204.png" alt="SupportFlow AI customer chat interface – screenshot 4" width="48%">
-</p>
+<img src="docs/screenshots/UI%201.png" alt="SupportFlow AI customer chat interface – UI 1" width="800">The customer-facing chat interface.
+
+<img src="docs/screenshots/UI%202.png" alt="SupportFlow AI customer chat interface – UI 2" width="800">An example of a customer conversation with the AI support agent.
+
+<img src="docs/screenshots/UI%203.png" alt="SupportFlow AI customer chat interface – UI 3" width="800">The support agent responding to a customer request.
+
+<img src="docs/screenshots/UI%204.png" alt="SupportFlow AI customer chat interface – UI 4" width="800">Another view of the customer support interaction.
 
 ### 2. n8n Automation Workflow
 
