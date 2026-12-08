@@ -1,0 +1,20 @@
+TECHSTORE - PRODUCT INFORMATION
+
+Demo catalogue:
+1. Wireless Mouse
+   - Category: Computer accessories
+   - Description: Wireless mouse for everyday office and home use.
+   - Warranty: Confirm warranty eligibility with support before making a promise.
+
+2. USB-C Charger
+   - Category: Mobile accessories
+   - Description: USB-C wall charger for compatible devices.
+   - Compatibility: Customers should check their device's supported charging specifications.
+
+3. Bluetooth Headphones
+   - Category: Audio
+   - Description: Wireless headphones for music and calls.
+   - Battery life and warranty details: Not specified in this demo catalogue; escalate questions requiring exact specifications.
+
+AI assistant rule:
+Never invent prices, stock availability, technical specifications, or warranty terms. If information is missing, say so and offer human support.
