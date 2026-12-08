@@ -1,6 +1,6 @@
 # SupportFlow AI – AI-Powered Customer Support Agent
 
-An AI-powered customer support automation system built using React, n8n, PostgreSQL and AI Agents.
+An AI-powered customer support automation system built using **React, n8n, PostgreSQL and AI Agents**.
 
 SupportFlow AI provides customers with an interactive chat interface where they can ask questions, check order information, report shipping and refund issues, and request support.
 
@@ -209,13 +209,15 @@ The following screenshots demonstrate the application's interface, automation wo
 
 ### 1. Customer Chat Interface
 
-The React-based customer interface used to communicate with the AI support agent.
+The React-based customer interface used by customers to communicate with the AI support agent.
 
-![Customer Chat Interface]
-(docs/screenshots/UI 1)
-(docs/screenshots/UI 2)
-(docs/screenshots/UI 3)
-(docs/screenshots/UI 4)
+![Customer Chat Interface 1](docs/screenshots/UI%201)
+
+![Customer Chat Interface 2](docs/screenshots/UI%202)
+
+![Customer Chat Interface 3](docs/screenshots/UI%203)
+
+![Customer Chat Interface 4](docs/screenshots/UI%204)
 
 ### 2. n8n Automation Workflow
 
@@ -365,7 +367,10 @@ SupportFlow-AI/
 │
 ├── docs/
 │   └── screenshots/
-│       ├── 01-customer-chat.png
+│       ├── UI 1
+│       ├── UI 2
+│       ├── UI 3
+│       ├── UI 4
 │       ├── 02-n8n-workflow.png
 │       ├── 03-ai-agent-execution.png
 │       ├── 04-postgresql-tickets.png
@@ -513,4 +518,4 @@ Project Repository: [SupportFlow AI](https://github.com/DiyalMirza/SupportFlow-A
 
 ---
 
-*SupportFlow AI is a personal learning and portfolio project demonstrating AI-powered customer support automation through React, n8n, PostgreSQL and AI Agents.*
+*SupportFlow AI is a personal learning and portfolio project demonstrating AI-powered customer support automation through React, n8n, PostgreSQL and AI Agents.*</Writing
