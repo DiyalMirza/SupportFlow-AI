@@ -223,31 +223,43 @@ The React-based customer interface used by customers to communicate with the AI 
 
 The n8n workflow showing the AI Agent and its connected automation tools.
 
-<img src="docs/screenshots/w2.png" alt="SupportFlow AI customer chat interface – UI 1" width="800">
+<img src="docs/screenshots/n8n 2.png" alt="SupportFlow AI customer chat interface – n8n 2" width="800">
 
-<img src="docs/screenshots/w1.png" alt="SupportFlow AI customer chat interface – UI 1" width="800">
+<img src="docs/screenshots/n8n 1.png" alt="SupportFlow AI customer chat interface – n8n 1" width="800">
 
-<img src="docs/screenshots/w3.png" alt="SupportFlow AI customer chat interface – UI 1" width="800">
+<img src="docs/screenshots/n8n 3.png" alt="SupportFlow AI customer chat interface – n8n 3" width="800">
 
-<img src="docs/screenshots/w4.png" alt="SupportFlow AI customer chat interface – UI 1" width="800">
+<img src="docs/screenshots/n8n 4.png" alt="SupportFlow AI customer chat interface – n8n 4" width="800">
 
 ### 3. AI Agent Execution
 
 An example of the AI Agent processing a customer request and interacting with connected tools.
 
-<img src="docs/screenshots/UI%201.png" alt="SupportFlow AI customer chat interface – UI 1" width="800">
+<img src="docs/screenshots/w1.png" alt="SupportFlow AI customer chat interface – w1 " width="800">
+
+<img src="docs/screenshots/w2.png" alt="SupportFlow AI customer chat interface – w2" width="800">
 
 ### 4. PostgreSQL Database
 
 Database records containing customer orders and support ticket information.
 
-<img src="docs/screenshots/UI%201.png" alt="SupportFlow AI customer chat interface – UI 1" width="800">
+<img src="docs/screenshots/db1.png" alt="SupportFlow AI customer chat interface – db1" width="800">
+
+<img src="docs/screenshots/db2.png" alt="SupportFlow AI customer chat interface – db2" width="800">
+
+<img src="docs/screenshots/db3.png" alt="SupportFlow AI customer chat interface – db3" width="800">
+
+<img src="docs/screenshots/db4.png" alt="SupportFlow AI customer chat interface – db4" width="800">
 
 ### 5. Email Escalation
 
 An example of an automated complaint escalation email sent to the relevant department.
 
-<img src="docs/screenshots/UI%201.png" alt="SupportFlow AI customer chat interface – UI 1" width="800">
+<img src="docs/screenshots/em1.png" alt="SupportFlow AI customer chat interface – em1" width="800">
+
+<img src="docs/screenshots/em2.png" alt="SupportFlow AI customer chat interface – em2" width="800">
+
+<img src="docs/screenshots/em3.png" alt="SupportFlow AI customer chat interface – em3" width="800">
 
 ---
 
